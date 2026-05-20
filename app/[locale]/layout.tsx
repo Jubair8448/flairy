@@ -8,7 +8,7 @@ import { routing } from '@/i18n/routing'
 import { notFound } from 'next/navigation'
 import { getSetting } from '@/lib/actions/setting.actions'
 import { cookies } from 'next/headers'
-// @ts-expect-error
+
 import '../globals.css'
 const geistSans = Geist({
   variable: '--font-geist-sans',
